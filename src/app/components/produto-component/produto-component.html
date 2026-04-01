@@ -1,8 +1,13 @@
-<mat-card>
-  <mat-card-title>
-    {{ produto.title }}
-  </mat-card-title>
+<mat-card class="prod-card">
+  <mat-card-header>
+    <mat-card-title>
+      {{ produto.title }}
+    </mat-card-title>
+  </mat-card-header>
+  <img mat-card-image class="prod-img" [src]="produto.images[0]" />
   <mat-card-content>
-    <img class="prod-img" [src]="produto.image" />
+    {{ produto.description }}
+    <mat-divider></mat-divider>
+    <h2>{{ produto.price | currency: 'BRL' }}</h2>
   </mat-card-content>
 </mat-card>

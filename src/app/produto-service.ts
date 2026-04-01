@@ -14,7 +14,7 @@ export class ProdutoService {
 
   // metodo que busca toos os produtos
   public buscarProdutos() : Observable<Produto[]> {
-    const url = 'https://fakestoreapi.com/products';
+    const url = 'https://api.escuelajs.co/api/v1/products';
    return this.http.get<Produto[]>(url);
   }
 

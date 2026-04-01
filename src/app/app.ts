@@ -12,13 +12,5 @@ import { ProdutoComponent } from './components/produto-component/produto-compone
   styleUrl: './app.scss'
 })
 export class App {
-  loading = signal<boolean>(true);
-  produtos:any;
-  constructor(private produtoService: ProdutoService){
-    produtoService.buscarProdutos()
-    .subscribe( (resposta:Produto[])=>{
-      this.loading.set(false);
-      this.produtos = resposta;
-    } );
-  }
+  
 }

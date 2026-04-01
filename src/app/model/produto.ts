@@ -5,5 +5,5 @@ export interface Produto {
    price:number;
    description:string;
    category:string;
-   image: string;
+   images: string[];
 }

@@ -1,13 +1,1 @@
-<h1>Lojinha do angular</h1>
-
-@if (loading()) {
-  <div class="loading">
-    <p>Aguarde, buscando produtos...</p>
-    <mat-spinner diameter="40"></mat-spinner>
-  </div>
-} @else {
-  os {{ produtos.length }} produtos chegaram!
-  @for (p of produtos; track p.id) {
-    <app-produto-component [produto]="p"></app-produto-component>
-  }
-}
+<router-outlet></router-outlet>
