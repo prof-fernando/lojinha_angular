@@ -1,1 +1,28 @@
-<p>carrinho works!</p>
+<mat-toolbar>
+  <button
+    matIconButton
+    routerLink="/produtos"
+    class="example-icon"
+    aria-label="Example icon-button with menu icon"
+  >
+    <mat-icon>arrow_back</mat-icon>
+  </button>
+  <span>Carrinho</span>
+</mat-toolbar>
+<mat-divider></mat-divider>
+<mat-card>
+  <mat-card-header>
+    <img mat-card-avatar src="" />
+    <mat-card-title>nome produto</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <button mat-icon-button (click)="setQuantidade(-1)">
+      <mat-icon>remove</mat-icon>
+    </button>
+    <input mat-input type="number" [value]="quantidade" />
+    <button mat-icon-button (click)="setQuantidade(1)">
+      <mat-icon>add</mat-icon>
+    </button>
+    <span> R$ 0,00 </span>
+  </mat-card-content>
+</mat-card>

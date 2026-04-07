@@ -7,10 +7,8 @@ import { ProdutoComponent } from './components/produto-component/produto-compone
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, MatProgressSpinnerModule, ProdutoComponent],
+  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
-export class App {
-  
-}
+export class App {}
