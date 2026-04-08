@@ -10,19 +10,25 @@
   <span>Carrinho</span>
 </mat-toolbar>
 <mat-divider></mat-divider>
-<mat-card>
-  <mat-card-header>
-    <img mat-card-avatar src="" />
-    <mat-card-title>nome produto</mat-card-title>
-  </mat-card-header>
-  <mat-card-content>
-    <button mat-icon-button (click)="setQuantidade(-1)">
-      <mat-icon>remove</mat-icon>
-    </button>
-    <input mat-input type="number" [value]="quantidade" />
-    <button mat-icon-button (click)="setQuantidade(1)">
-      <mat-icon>add</mat-icon>
-    </button>
-    <span> R$ 0,00 </span>
-  </mat-card-content>
-</mat-card>
+@if (produto()) {
+  <mat-card>
+    <mat-card-header>
+      <img mat-card-avatar [src]="produto()?.images" />
+      <mat-card-title>{{ produto()?.title }}</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <button mat-icon-button (click)="setQuantidade(-1)">
+        <mat-icon>remove</mat-icon>
+      </button>
+
+      <mat-form-field appearance="outline">
+        <mat-label>quatidade</mat-label>
+        <input matInput type="number" [value]="quantidade" />
+      </mat-form-field>
+      <button mat-icon-button (click)="setQuantidade(1)">
+        <mat-icon>add</mat-icon>
+      </button>
+      <span> R$ {{ total }} </span>
+    </mat-card-content>
+  </mat-card>
+}

@@ -11,6 +11,6 @@
     <h2>{{ produto.price | currency: 'BRL' }}</h2>
   </mat-card-content>
   <mat-card-footer>
-    <button mat-button routerLink="/carrinho">comprar</button>
+    <button mat-button routerLink="/carrinho/{{ produto.id }}">comprar</button>
   </mat-card-footer>
 </mat-card>
